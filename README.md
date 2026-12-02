@@ -1,6 +1,6 @@
 # Freeze Tag
 
-## Project Overview
+## Project Overview 
 
 Freeze Tag is a browser-based training simulator for The Ohio State University
 College of Nursing. Student workers and research lab staff can practice finding
